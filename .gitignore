@@ -1,0 +1,7 @@
+# Ignore build artefacts and old coursework
+*.exe
+*.class
+IP1.cpp
+GabijaJanusauskaiteE*.cpp
+AtspekSkaiciu.*
+testas.exe
