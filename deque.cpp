@@ -32,6 +32,7 @@ bool Deque::empty() const { return sz == 0; }
 std::size_t Deque::size() const { return sz; }
 
 void Deque::push_front(int value) {
+
     Node* n = new Node(value);
     n->next = head;
     if (head) head->prev = n; else tail = n;
@@ -130,6 +131,7 @@ void Deque::reverse() {
 void Deque::rotate(long long k) {
     if (sz == 0) return;
     long long m = (k % static_cast<long long>(sz) + sz) % sz;
+    if (k < 0) return;
     if (m == 0) return;
 
     Node* newHead = nodeAt(sz - m);
